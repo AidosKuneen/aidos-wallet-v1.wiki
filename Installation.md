@@ -1,4 +1,3 @@
-# Installation
 ### Windows
 1. After downloading, keep the file.
 2. Run the installer, if Microsoft Defender SmartScreen show up click the More Info.
