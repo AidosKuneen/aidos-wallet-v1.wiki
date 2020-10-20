@@ -7,4 +7,4 @@
 - If prompted with Aidos Wallet cannot be opened because the developer cannot be verified click the Cancel.
 - Go to System Preferences.
 - Go to Security & Privacy.
-- Then you can see Aidos Wallet Open Anyway.
+- Then you can see and click the Aidos Wallet Open Anyway.
